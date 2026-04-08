@@ -1,0 +1,22 @@
+{
+  "public_identifier": "raj-patel-123",
+  "full_name": " Raj   Patel ",
+  "headline": null,
+  "summary": " Builds outbound systems for B2B SaaS. ",
+  "location_name": null,
+  "positions": [
+    {
+      "title": null,
+      "company_name": "SignalBox",
+      "location": "Remote",
+      "date_range": { "start": { "year": 2024 }, "end": null }
+    }
+  ],
+  "educations": [
+    {
+      "school_name": " IIT Delhi ",
+      "degree_name": null,
+      "field_of_study": " Computer Science "
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "public_identifier": "raj-patel-123",
+  "linkedin_url": "https://www.linkedin.com/in/raj-patel-123/",
+  "first_name": "Raj",
+  "last_name": "Patel",
+  "full_name": "Raj Patel",
+  "headline": "",
+  "current_role_title": "",
+  "company_name": "SignalBox",
+  "location_name": "",
+  "summary": "Builds outbound systems for B2B SaaS.",
+  "positions": [
+    {
+      "title": "",
+      "company_name": "SignalBox",
+      "location": "Remote"
+    }
+  ],
+  "educations": [
+    {
+      "school_name": "IIT Delhi",
+      "degree_name": "",
+      "field_of_study": "Computer Science"
+    }
+  ],
+  "profile_text": " builds outbound systems for b2b saas.  raj patel  signalbox remote iit delhi  computer science"
+}
